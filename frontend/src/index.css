@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+  font-family: 'AnimeAce';
+  src: url('/fonts/animeace2_0bbcyr.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'SitDown';
+  src: url('/fonts/SitDownRound-Regular.woff2') format('woff2');
+}
+
+.anime-font {
+  font-family: 'AnimeAce', sans-serif;
+}
+
+.sitdown-font {
+    font-family: 'SitDown', sans-serif;
+}
